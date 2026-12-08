@@ -1,0 +1,64 @@
+{
+  "$schema": "Bob 品牌家族 v2.0",
+  "brand": {
+    "blue": "#1D63F0",
+    "cursor": "#34C4FF",
+    "ink": "#0F1115"
+  },
+  "products": {
+    "bob-api": {
+      "name": "Bob API",
+      "short": "Bob API",
+      "role": "模型 API 平台",
+      "platform": "web",
+      "url": "https://bob-api.com",
+      "tone": "天蓝",
+      "tile": [
+        "#74C8FF",
+        "#3EA4EC",
+        "#1C74D8"
+      ],
+      "flat": "#2B8CE6",
+      "cursor": [
+        "#2D74F7",
+        "#1D63F0"
+      ]
+    },
+    "bob-work": {
+      "name": "Bob Work",
+      "short": "Bob Work",
+      "role": "桌面智能体",
+      "platform": "electron",
+      "url": "https://github.com/d100000/BobWork",
+      "tone": "Bob 蓝",
+      "tile": [
+        "#4FA0FF",
+        "#1D63F0",
+        "#0B34B4"
+      ],
+      "flat": "#1D63F0",
+      "cursor": [
+        "#63DDFF",
+        "#34C4FF"
+      ]
+    },
+    "ai-helper": {
+      "name": "Bob AI Helper",
+      "short": "AI Helper",
+      "role": "AI 编程客户端配置工具",
+      "platform": "tauri",
+      "url": "https://github.com/d100000/AI-Helper",
+      "tone": "午夜蓝",
+      "tile": [
+        "#2A4C92",
+        "#14295E",
+        "#0A1433"
+      ],
+      "flat": "#0B1F4D",
+      "cursor": [
+        "#63DDFF",
+        "#34C4FF"
+      ]
+    }
+  }
+}

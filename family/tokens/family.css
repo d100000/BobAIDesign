@@ -1,0 +1,11 @@
+/* Bob 品牌家族：每个产品的图标底色。由 shared/source/build-family.mjs 生成，不要手改。 */
+:root {
+  --bob-blue: #1D63F0;
+  --bob-cursor: #34C4FF;
+  --bob-api-flat: #2B8CE6;
+  --bob-api-tile: linear-gradient(135deg, #74C8FF 0%, #3EA4EC 50%, #1C74D8 100%);
+  --bob-work-flat: #1D63F0;
+  --bob-work-tile: linear-gradient(135deg, #4FA0FF 0%, #1D63F0 50%, #0B34B4 100%);
+  --ai-helper-flat: #0B1F4D;
+  --ai-helper-tile: linear-gradient(135deg, #2A4C92 0%, #14295E 50%, #0A1433 100%);
+}

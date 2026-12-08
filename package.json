@@ -1,0 +1,18 @@
+{
+  "name": "bob-ai-design",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bob 品牌家族视觉物料：Bob API、Bob Work、Bob AI Helper 共用同一个标志",
+  "scripts": {
+    "build": "node shared/source/build-all.mjs",
+    "build:family": "node shared/source/build-family.mjs",
+    "index": "node shared/source/skill-refs.mjs"
+  },
+  "devDependencies": {
+    "fontkit": "2.0.4",
+    "sharp": "0.35.5"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
