@@ -76,6 +76,8 @@ Bob API、Bob Work、Bob AI Helper 三个产品共用同一个标志：字母 B�
 | React 里的标志 | `dev/react/BobMark.tsx` |
 | 直接覆盖到产品仓库的替换包 | Bob API：`dev/site-resources/`；Bob Work：`dev/desktop-resources/`；AI Helper：`dev/tauri-icons/`、`dev/public/` |
 | 三个产品并排 | `family/lineup/` |
+| 给人看的全部物料目录 | 仓库根目录的 `物料说明.html`（按产品和类别列出每个文件，带预览） |
+| 介绍品牌的 PPT | 仓库根目录的 `Bob-品牌家族视觉设计.pptx`（36 页，文字可编辑）。要做新的带品牌的 PPT 时，从它的版式和配色改 |
 
 完整的文件清单在 `references/file-index.md`。找不到想要的尺寸时先查它，再考虑从 SVG 导出。
 

@@ -14,6 +14,8 @@ products/<产品>/<方案>/<类别>/<文件>
 
 三个产品、两套方案的文件名完全相同，换产品只需要换路径里的产品名。
 
+想先整体看一遍时，打开仓库根目录的两个文件：《物料说明.html》按产品和类别列出全部文件，带预览图；《Bob-品牌家族视觉设计.pptx》是三个产品完整的视觉设计，共 36 页，可以直接拿去讲或者改。
+
 ## 三个产品的区别
 
 | 产品 | 全名 | 图标底色 | 平台 | 物料 |
@@ -91,4 +93,4 @@ npm install
 npm run build
 ```
 
-只生成一个产品时运行 `npm run build -- bob-api`。需要 Node 20.11 以上、macOS 自带的 `iconutil`，以及本机装有 Google Chrome。
+只生成一个产品时运行 `npm run build -- bob-api`。《物料说明.html》和 PPT 也会一并重新生成，只重做它们时运行 `npm run catalog` 和 `npm run deck`。需要 Node 20.11 以上、macOS 自带的 `iconutil`，以及本机装有 Google Chrome。

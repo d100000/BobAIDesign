@@ -6,10 +6,14 @@
   "scripts": {
     "build": "node shared/source/build-all.mjs",
     "build:family": "node shared/source/build-family.mjs",
-    "index": "node shared/source/skill-refs.mjs"
+    "index": "node shared/source/skill-refs.mjs",
+    "catalog": "node shared/source/build-catalog.mjs",
+    "deck": "node shared/source/build-deck.mjs"
   },
   "devDependencies": {
     "fontkit": "2.0.4",
+    "jszip": "3.10.1",
+    "pptxgenjs": "4.0.1",
     "sharp": "0.35.5"
   },
   "engines": {

@@ -14,7 +14,7 @@
 
 ## 仓库根目录
 
-- `./`：`AGENTS.md`、`Bob-品牌家族视觉规范.html`、`CLAUDE.md`、`overview.png`、`package.json`、`README.md`、`使用说明.md`
+- `./`：`AGENTS.md`、`Bob-品牌家族视觉规范.html`、`Bob-品牌家族视觉设计.pptx`、`CLAUDE.md`、`overview.png`、`package.json`、`README.md`、`使用说明.md`、`物料说明.html`
 
 ## 家族共用 `family/`（52 个文件）
 

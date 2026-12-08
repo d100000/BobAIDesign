@@ -18,6 +18,8 @@ Bob API、Bob Work、Bob AI Helper 三个产品共用同一个标志。这个仓
 
 - [`Bob-品牌家族视觉规范.html`](Bob-品牌家族视觉规范.html)：家族规范，共 11 页，下载后用浏览器打开。PDF 在 [`family/guidelines/`](family/guidelines/)
 - [`overview.png`](overview.png)：家族规范的总览缩略图
+- [`物料说明.html`](物料说明.html)：全部物料的目录页，按产品和类别列出每个文件的预览、尺寸和用途，下载后用浏览器打开
+- [`Bob-品牌家族视觉设计.pptx`](Bob-品牌家族视觉设计.pptx)：三个产品完整的视觉设计，共 36 页，文字可以编辑
 - [`使用说明.md`](使用说明.md)：每个产品要用哪些文件、拷到哪里
 - 每个产品文件夹里另有一份 20 页的产品规范（HTML、PDF、每页图片）
 
@@ -75,7 +77,7 @@ npm install
 npm run build
 ```
 
-需要 Node 20.11 以上、macOS 自带的 `iconutil`，以及本机装有 Google Chrome。
+`npm run build` 会一并重新生成《物料说明.html》和 PPT；只重做这两个文件时运行 `npm run catalog` 和 `npm run deck`。需要 Node 20.11 以上、macOS 自带的 `iconutil`，以及本机装有 Google Chrome。
 
 ## 现状
 
