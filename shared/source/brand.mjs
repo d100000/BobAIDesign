@@ -22,6 +22,7 @@ const pre = (title, text) => `<div class="mini-title">${title}</div><pre>${text}
 /**
  * 三个产品共用同一个标志。区别只有三处：产品名（字标）、图标底色（同一个蓝色的浅、中、深三档）、光标颜色。
  * tile 是标准版瓷砖渐变，flat 是简化版纯色瓷砖，cursor 是标准版瓷砖里光标的渐变。
+ * apply 是落地清单：用在哪、用哪个文件（相对 products/<产品>/01-standard/）。
  */
 export const PRODUCTS = {
   'bob-api': {
@@ -29,6 +30,7 @@ export const PRODUCTS = {
     url: 'https://bob-api.com', tone: '天蓝', cursorName: '蓝色',
     tile: ['#74C8FF', '#3EA4EC', '#1C74D8'], flat: '#2B8CE6', cursor: ['#2D74F7', '#1D63F0'],
     tagline: '一个 API 接入全部模型', sub: 'Claude、GPT、Gemini、DeepSeek 等主流模型 · 兼容 OpenAI 与 Anthropic 接口 · 按量计费',
+    apply: [['页头标志', 'logo/svg/lockup-horizontal-color.svg（深色页头用 -reverse）'], ['浏览器图标', 'web/ 整个文件夹放到站点根目录，head-snippet.html 放进 <head>'], ['bob-api 仓库', 'dev/site-resources/ 覆盖 web/public/ 里的 logo.png、favicon.ico、og-image.jpg'], ['后台 Logo 地址', 'dev/site-resources/logo-1024.png 上传后填入「系统设置」'], ['分享图、公众号', 'social/og-image-1200x630.png、wechat-cover-900x383.png'], ['界面变量', 'dev/tokens/tokens.css（--bw-product 是天蓝）']],
     pack: ['站点替换包', 'dev/site-resources/', '与 bob-api 仓库 web/public 同名'],
     devHtml: pre('站点图标（bob-api 仓库）', `把 dev/site-resources/ 里的 logo.png、favicon.ico、
 og-image.jpg 覆盖到 web/public/（文件名一致）。
@@ -41,6 +43,7 @@ og-image.jpg 覆盖到 web/public/（文件名一致）。
     url: 'https://github.com/d100000/BobWork', tone: 'Bob 蓝', cursorName: '青色',
     tile: ['#4FA0FF', '#1D63F0', '#0B34B4'], flat: '#1D63F0', cursor: CYAN,
     tagline: '登录即用的桌面智能体', sub: 'Bob API 官方桌面智能体 · 基于开源的 DeepSeek Harness 构建',
+    apply: [['安装包图标', 'app-icon/macos/AppIcon.icns、app-icon/windows/app.ico'], ['harness 资源', 'dev/desktop-resources/ 覆盖 harness/apps/desktop/resources/'], ['菜单栏、托盘', 'tray/macos/trayTemplate*.png、tray/windows/tray.ico'], ['界面内标志', 'dev/react/BobMark.tsx（24px 及以下自动换小尺寸版）'], ['项目首页', 'web/ 整个文件夹 + head-snippet.html'], ['GitHub 预览图', 'social/github-social-1280x640.png']],
     pack: ['桌面端替换包', 'dev/desktop-resources/', '与 harness/apps/desktop/resources 同名'],
     devHtml: pre('桌面端图标', `把 dev/desktop-resources/ 里的文件覆盖到
 harness/apps/desktop/resources/（文件名一致）。
@@ -53,6 +56,7 @@ const tray = new Tray(path.join(res, 'trayTemplate.png'))`),
     url: 'https://github.com/d100000/AI-Helper', tone: '午夜蓝', cursorName: '青色',
     tile: ['#2A4C92', '#14295E', '#0A1433'], flat: '#0B1F4D', cursor: CYAN,
     tagline: '一键配置 AI 编程客户端', sub: '为 Cursor、Claude Code、Codex 等设置 Bob API 的地址、Key 与模型 · 开源免费',
+    apply: [['Tauri 图标', 'dev/tauri-icons/ 覆盖 src-tauri/icons/（32x32、128x128、icon.icns、icon.ico、Square*Logo…）'], ['界面与 README', 'dev/public/ 覆盖 public/（logo.png、brand-logo.png、favicon.ico）'], ['菜单栏', 'dev/tauri-icons/tray/macos/statusTemplate*.png，设 icon_as_template(true)'], ['界面内标志', 'dev/react/BobMark.tsx'], ['官网 helper.bob-api.com', 'web/ 整个文件夹 + head-snippet.html'], ['GitHub 预览图', 'social/github-social-1280x640.png']],
     pack: ['Tauri 替换包', 'dev/tauri-icons/、dev/public/', '与 src-tauri/icons、public 同名'],
     devHtml: pre('桌面端图标（Tauri）', `把 dev/tauri-icons/ 里的文件覆盖到 src-tauri/icons/，
 把 dev/public/ 里的文件覆盖到 public/（文件名一致）。

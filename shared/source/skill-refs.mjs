@@ -4,26 +4,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { ROOT, C, PRODUCTS, contrast } from './brand.mjs'
 import { TYPE, FONTS, RADIUS, SPACE, contrastTable } from './tokens.mjs'
+import { group } from './files.mjs'
 
 const REF = path.join(ROOT, 'skills/bob-brand/references')
 fs.mkdirSync(REF, { recursive: true })
-const VAR = /(\d+(?:\.\d+)?|color|reverse|black|white|ink|light|dark)/
-/** 把只差尺寸或颜色的文件名合成一条，例如 app-icon-{16,32,48}.png。 */
-function group(names) {
-  const map = new Map()
-  for (const n of names) {
-    const parts = n.split(VAR)
-    const key = parts.map((p, i) => i % 2 ? '\0' : p).join('')
-    if (!map.has(key)) map.set(key, [])
-    map.get(key).push(parts)
-  }
-  return [...map.values()].flatMap(rows => {
-    if (rows.length === 1) return [rows[0].join('')]
-    const slots = rows[0].map((_, i) => i % 2 ? [...new Set(rows.map(r => r[i]))] : null)
-    if (slots.filter(Boolean).reduce((a, s) => a * s.length, 1) !== rows.length) return rows.map(r => r.join(''))
-    return [rows[0].map((p, i) => i % 2 ? (slots[i].length > 1 ? `{${slots[i].join(',')}}` : slots[i][0]) : p).join('')]
-  })
-}
 function tree(dir, rel = '') {
   const ents = fs.readdirSync(dir, { withFileTypes: true }).filter(e => !e.name.startsWith('.'))
   const files = ents.filter(e => e.isFile()).map(e => e.name).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
