@@ -8,7 +8,8 @@
     "build:family": "node shared/source/build-family.mjs",
     "index": "node shared/source/skill-refs.mjs",
     "catalog": "node shared/source/build-catalog.mjs",
-    "deck": "node shared/source/build-deck.mjs"
+    "deck": "node shared/source/build-deck.mjs",
+    "rules": "node shared/source/build-logo-rules.mjs"
   },
   "devDependencies": {
     "fontkit": "2.0.4",

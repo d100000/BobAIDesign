@@ -65,6 +65,16 @@ skills/        给 AI 用的技能 bob-brand
 - **Claude 应用**：把 `skills/bob-brand` 文件夹压缩成 zip，在技能管理里上传。
 - **其他 AI 工具**：让它先读 `skills/bob-brand/SKILL.md`。仓库根目录的 `AGENTS.md` 已经写了这一条。
 
+### 给外部 AI 的 Logo 使用规则
+
+[`skills/bob-logo-rules/SKILL.md`](skills/bob-logo-rules/SKILL.md) 是单独一份、自成一体的 Logo 使用规则，给手上没有这个仓库的 AI 用（外包、合作方、聊天类 AI）。它写明了怎么选文件、从哪下载、留白和最小尺寸、不能做什么，并内嵌了标志的官方源码。三种用法任选：
+
+- 把整份文件的内容贴给那个 AI 当提示词。
+- 让它先读这个地址：`https://raw.githubusercontent.com/d100000/BobAIDesign/main/skills/bob-logo-rules/SKILL.md`
+- 支持技能的工具：把 `skills/bob-logo-rules` 文件夹当技能装上。
+
+这份规则由 `shared/source/logo-rules.template.md` 生成。要改规则，改模板后运行 `npm run rules`。
+
 ## 修改和重新生成
 
 所有文件由 `shared/source/` 里的脚本生成，不要直接改生成出来的文件。产品的名字、底色和文案在 `shared/source/brand.mjs` 的 `PRODUCTS` 里。
